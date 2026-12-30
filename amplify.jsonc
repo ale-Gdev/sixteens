@@ -1,0 +1,9 @@
+{
+  // A static site. Every path is a real file, so there are no routes to set.
+  "name": "sixteens",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  }
+}
